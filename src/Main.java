@@ -20,8 +20,25 @@ public class Main {
             b.printPeriod(period);
             period++;
         }
+       //Test case 1
         b.printPeriod(4);
         System.out.println(b.makeAppointment(2, 4, 22));
+        b.printPeriod(4);
+       //Test Case 2
+        b.printPeriod(3);
+        System.out.println(b.makeAppointment(3, 4, 3));
+        b.printPeriod(3);
+        //Test case 3 (all 3 periods)
+        b.printPeriod(2);
+        System.out.println(b.makeAppointment(2, 4, 30));
+        b.printPeriod(2);
+
+        b.printPeriod(3);
+        System.out.println(b.makeAppointment(2, 4, 30));
+        b.printPeriod(3);
+
+        b.printPeriod(4);
+        System.out.println(b.makeAppointment(2, 4, 30));
         b.printPeriod(4);
     }
 }
